@@ -81,7 +81,7 @@ Scarichi i file dalla banca e li carichi tu: il programma riconosce il conto dal
 
 ## Tutte le funzioni
 
-Sono quelle della versione 0.5.1, con i nomi delle pagine del programma. Dove c'è scritto (AI) serve una funzione AI facoltativa; tutto il resto funziona senza.
+Sono quelle della versione 0.5.2, con i nomi delle pagine del programma. Dove c'è scritto (AI) serve una funzione AI facoltativa; tutto il resto funziona senza.
 
 | Pagina | Cosa ci trovi |
 |---|---|
