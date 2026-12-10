@@ -11,8 +11,20 @@
 
 ![La Dashboard di CYMo: quanto puoi ancora spendere questo mese, il disponibile di oggi sopra la riserva, spese fisse, patrimonio e prossime scadenze. Dati di esempio.](immagini/home.png)
 
+## Novità della versione 0.5.4
+
+- **Puoi togliere dal PC dell'altra persona le cose tue che le versioni 0.5.0 e 0.5.1 le avevano mandato.** CYMo le cerca e te le mostra in «Da sistemare»; con «Toglile dal suo PC» spariscono dal suo PC al prossimo scambio e restano solo tue.
+- **La cifratura usa `cryptography`,** una libreria riconosciuta e controllata da moltissimi programmi, al posto del codice scritto da noi. I dati e gli scambi che hai già restano leggibili.
+- **CYMo è più difficile da bloccare** con un vecchio file Excel rovinato o con un testo importato molto lungo.
+- **«Carica file» è in alto a destra su ogni pagina,** e il pulsante principale è «Scegli i file».
+- **Gli acquisti copiati da un sito, come la pagina «Acquisti» di Klarna, si incollano su «Acquisti e ordini».**
+- **Le Impostazioni sono più ordinate,** con riquadri separati e, nelle pagine lunghe, una barra per saltare alle sezioni.
+
+Tutte le novità e le cose da sapere sono nella [pagina della versione 0.5.4](https://github.com/qbl-labs/CYMo/releases/tag/v0.5.4); le versioni precedenti sono in [Releases](https://github.com/qbl-labs/CYMo/releases).
+
 ## Indice
 
+- [Novità della versione 0.5.4](#novità-della-versione-054)
 - [Cosa fa](#cosa-fa)
 - [Tutte le funzioni](#tutte-le-funzioni)
 - [Quali file legge](#quali-file-legge)
@@ -81,12 +93,13 @@ Scarichi i file dalla banca e li carichi tu: il programma riconosce il conto dal
 
 ## Tutte le funzioni
 
-Sono quelle della versione 0.5.3, con i nomi delle pagine del programma. Dove c'è scritto (AI) serve una funzione AI facoltativa; tutto il resto funziona senza.
+Sono quelle della versione 0.5.4, con i nomi delle pagine del programma. Dove c'è scritto (AI) serve una funzione AI facoltativa; tutto il resto funziona senza.
 
 | Pagina | Cosa ci trovi |
 |---|---|
 | **Dashboard** | Quanto hai, quanto puoi ancora spendere nel mese e cosa arriva nei prossimi giorni |
-| **Movimenti** | Ricerca e correzione dei movimenti; «Carica file» con la prova prima di salvare; file di qualunque banca, scegliendo le colonne |
+| **Carica file** | In alto a destra su ogni pagina: estratti conto, cedolini, bollette e ordini, con la prova prima di salvare; file di qualunque banca, scegliendo le colonne |
+| **Movimenti** | Ricerca e correzione dei movimenti |
 | **Andamento** | Il mese con entrate, uscite, dove vanno i soldi, budget e confronto col mese prima; l'anno mese per mese; lo stipendio nel tempo, lordo e netto |
 | **Budget e fisse** | Spese fisse riconosciute dal programma e promemoria dei pagamenti; spese pianificate con la previsione dei conti; cambio auto e scelte a confronto; bollette e fornitori sui tuoi consumi; energia, fotovoltaico e batteria. La domanda scritta a parole (AI) e le bollette di fornitori non letti (AI) |
 | **Famiglia** | Quote e spese comuni, conti con terzi; figli e assegni, con l'assegno unico nella previsione; investimenti per i figli a confronto; polizze e rimborsi sanitari; stima dell'ISEE con simulatore |
