@@ -1,0 +1,77 @@
+# Novità delle versioni di CYMo
+
+Cosa cambia a ogni versione di Control Your Money, dalla più recente. Ogni versione ha anche la sua pagina in [Releases](https://github.com/qbl-labs/CYMo/releases), con il file da scaricare e le cose da sapere prima di usarla.
+
+## 0.5.4, 10 dicembre 2026
+
+Cosa cambia rispetto alla 0.5.3. Il file da scaricare è nella [pagina della versione 0.5.4](https://github.com/qbl-labs/CYMo/releases/tag/v0.5.4).
+
+- **Puoi togliere dal PC dell'altra persona le cose tue che le erano arrivate.** Con le versioni 0.5.0 e 0.5.1 alcune cose che tenevi solo per te sono state mandate anche all'altra persona. Adesso CYMo le cerca e, se ne trova, te le mostra in «Da sistemare». Se premi «Toglile dal suo PC», spariscono dal suo PC al prossimo scambio, mentre sui tuoi restano come sono, solo per te.
+- **La cifratura usa una libreria riconosciuta.** I dati che si scambiano i PC del gruppo e le chiavi della banca sono protetti con `cryptography`, una libreria usata e controllata da moltissimi programmi, al posto del codice scritto da noi. I dati e gli scambi che hai già restano leggibili.
+- **CYMo è più difficile da bloccare con un file costruito apposta.** Un vecchio file Excel rovinato o un testo importato molto lungo non possono più fermarlo o rallentarlo. La finestra di CYMo, poi, ricontrolla di parlare davvero con il programma prima di usare la chiave che li collega.
+- **«Carica file» è in alto a destra su ogni pagina.** Da lì si caricano estratti conto, cedolini, bollette e ordini. Il pulsante principale della pagina è «Scegli i file», e «Importa» compare solo quando hai scelto i file.
+- **Gli acquisti copiati da un sito si incollano su «Acquisti e ordini».** Per esempio la pagina «Acquisti» di Klarna: la copi per intero e la incolli lì, accanto agli acquisti già abbinati.
+- **Le Impostazioni sono più ordinate.** Ogni pagina ha i suoi riquadri separati e, quando è lunga, una barra in alto per saltare alle sezioni.
+- **Le email dei negozi che non sono ordini non diventano più acquisti.** Prima una richiesta di confermare un pagamento o un resoconto mensile poteva comparire fra gli ordini.
+- **Un fornitore che addebita luce e gas a parte compare come due spese fisse,** una per la luce e una per il gas.
+- **Dalla prossima versione l'aggiornamento non ti ferma.** Mentre CYMo scarica una versione nuova vedi una barra in fondo alla pagina e puoi continuare a usarlo; poi compare una schermata di CYMo al posto delle finestre di Windows e il programma si riapre da solo. Questo vale per gli aggiornamenti dopo la 0.5.4, perché a gestirli è la versione già installata.
+
+## 0.5.3, 9 dicembre 2026
+
+Cosa cambia rispetto alla 0.5.2. Il file da scaricare è nella [pagina della versione 0.5.3](https://github.com/qbl-labs/CYMo/releases/tag/v0.5.3).
+
+- **Gli aggiornamenti automatici funzionano anche con la password sui dati.** Prima CYMo ti chiedeva «Aggiornare adesso?» a ogni versione, anche se avevi scelto «Automatici». Adesso aspetta che tu abbia sbloccato i dati e poi si aggiorna da solo. Se non riesci a sbloccarli dopo tre tentativi, o se CYMo non riesce ad aprirsi, te lo chiede, così una correzione può arrivarti lo stesso.
+- **La scelta «Automatici» vale per il PC su cui la fai.** Prima un altro PC del gruppo poteva cambiarla anche sul tuo.
+- **La chiave di riserva si vede sempre.** Se la connessione cadeva proprio mentre creavi il gruppo, CYMo poteva andare avanti senza mostrartela.
+- **Se l'altra persona ha scritto un tuo ricovero e te lo fa vedere, quello che fai tu resta tuo.** In un caso raro la tua correzione poteva arrivare anche a lei, e se lo toglievi poteva sparire anche dal suo PC.
+- **CYMo ti avvisa se un vecchio file si legge senza password.** Succede solo se in passato i dati si erano danneggiati e CYMo ne aveva messo da parte una copia. La trovi in «Da sistemare» e scegli tu se tenerla o eliminarla.
+- **Le parti di altri autori dentro CYMo sono più controllate.** Ogni libreria è in un elenco approvato, e prima di ogni versione si controlla se ha difetti di sicurezza noti.
+
+## 0.5.2, 8 dicembre 2026
+
+Cosa cambia rispetto alla 0.5.1. Il file da scaricare è nella [pagina della versione 0.5.2](https://github.com/qbl-labs/CYMo/releases/tag/v0.5.2).
+
+Riguarda chi sincronizza CYMo con un'altra persona.
+
+- **Chi ti paga lo stipendio resta tuo.** Con la 0.5.1 tutto il gruppo riceveva chi ti paga lo stipendio, di chi sono i cedolini e le date di acquisto dei titoli che scrivi a mano, anche se tenevi tutto su «Solo io». Adesso ognuna di queste cose la vede solo chi hai scelto tu.
+- **La tua Certificazione Unica resta tua,** anche se l'altra persona ti fa vedere la sua stima ISEE. Prima, in quel caso, il tuo reddito le arrivava.
+- **Nella stima ISEE fatta in due, ogni Certificazione Unica va sotto la persona giusta,** anche se ognuno carica la sua dal proprio PC.
+- **Se avete una cosa con lo stesso nome, ognuno ha la sua.** Se tutti e due avete scritto una «Casa» e l'altra persona cancella la sua, la tua resta. Prima poteva sparire anche la tua.
+- **Se correggi una cosa tua che ha scritto l'altra persona,** come un cedolino o un ricovero, la correzione resta tua e a lei rimane quello che aveva scritto.
+- **Gli ordini tolti si comportano allo stesso modo su tutti i tuoi PC.** Se togli il tuo e l'altra persona ti fa vedere lo stesso ordine, al suo posto torna il suo con i suoi articoli.
+
+Se arrivi dalla 0.5.0, leggi anche [cosa è cambiato con la 0.5.1](https://github.com/qbl-labs/CYMo/releases/tag/v0.5.1).
+
+## 0.5.1, 8 dicembre 2026
+
+Cosa cambia rispetto alla 0.5.0. Il file da scaricare è nella [pagina della versione 0.5.1](https://github.com/qbl-labs/CYMo/releases/tag/v0.5.1).
+
+### Se usi più PC
+
+- **Non si perde più niente quando CYMo rifà i dati.** A volte, dopo uno scambio, CYMo deve rimettere insieme i dati da capo. Con la 0.5.0 in quel momento potevano sparire le parti dei movimenti divisi a mano, i conti creati a mano e alcuni giroconti. Adesso restano, e prima di rifare i dati CYMo ne salva una copia fra le copie di sicurezza.
+- **Note e categorie restano al loro posto.** Se due PC caricano estratti dello stesso conto con giorni in comune prima di essersi scambiati i dati, una nota o una categoria poteva finire sul movimento accanto. Adesso resta sul suo. Al primo scambio dopo l'aggiornamento CYMo rimette al posto giusto quelle che si erano spostate, quindi qualche nota o categoria può cambiare movimento: è la correzione.
+- **Senza internet non si perde niente.** Ciò che scrivi o carichi resta sul PC e parte verso gli altri quando torna la rete. Prima poteva sparire, anche se CYMo diceva che era salvato.
+- **Togliere un PC dal gruppo funziona fino in fondo.** Il PC tolto non riceve più le chiavi nuove, chi resta nel gruppo continua a leggere gli altri e il foglio della chiave di riserva resta buono. Un gruppo che con la 0.5.0 si era fermato riparte quando tutti i PC sono aggiornati.
+- **Una modifica fatta mentre i PC si scambiano i dati arriva agli altri,** anche quando nello stesso momento cambia la chiave di un conto.
+- **Un dato malformato arrivato da un altro PC non blocca più lo scambio:** CYMo lo mette in «Da sistemare» e continua.
+- **Se rimetti sul PC una copia vecchia della cartella dei dati,** CYMo se ne accorge e te lo dice, invece di scrivere modifiche che gli altri PC ignorerebbero.
+- **Chi salva mentre CYMo scambia i dati aspetta** fino a 30 secondi, invece di ricevere un errore dopo 5.
+- **La pagina Sincronizza è rifatta:** «Aggiungi un PC» si apre in una finestra a parte e il modo di sincronizzare si cambia con un pulsante.
+
+### Sicurezza e privacy
+
+- **Le cose «Solo io» restano tue.** Con la 0.5.0, se sincronizzavi CYMo con un'altra persona e lei ti faceva vedere il suo stipendio, anche il tuo poteva arrivare a lei, pur essendo rimasto su «Solo io». Poteva succedere con le cose personali, come lo stipendio o una polizza, e non con i conti. Adesso ciò che aggiungi resta «Solo io» finché non scegli tu di farlo vedere, tranne i casi che trovi più sotto in «Cosa sapere prima di usarla».
+- **Le copie di sicurezza seguono sempre la password.** Con la 0.5.0 alcune copie dei dati potevano restare leggibili senza password. Adesso si proteggono da sole, anche se la corrente va via mentre CYMo ci sta lavorando.
+- **La finestra non manda più niente a Microsoft per conto suo** quando si apre. Prima mandava un numero che riconosce l'installazione.
+- **Corretti altri difetti di sicurezza** nel programma e nelle librerie della finestra. Nessuno di questi faceva uscire dati dal PC.
+
+### Il resto
+
+- **Il logo sulla barra di Windows:** in alcuni casi al suo posto compariva un foglio bianco.
+- **Apertura più chiara e più rapida:** mentre CYMo si apre, la finestra dice cosa sta facendo, e fra la pagina d'ingresso e la Dashboard non si aspettano più 10-15 secondi.
+- **Abbonamenti pagati due volte:** se lo stesso abbonamento risulta pagato due volte, compare un avviso in cima a Spese fisse e in «Da sistemare». Canali o prodotti diversi dello stesso venditore non contano come doppi.
+- **Energia:** per chi ha un impianto ZCS il consumo di casa si conta allo stesso modo in tutti i giorni, senza le perdite di inverter e batteria.
+
+## 0.5.0, 6 dicembre 2026
+
+La prima versione pubblica di CYMo, in beta. Tutto quello che contiene è descritto nella [pagina della versione 0.5.0](https://github.com/qbl-labs/CYMo/releases/tag/v0.5.0).

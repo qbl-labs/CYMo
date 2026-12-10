@@ -20,7 +20,7 @@
 - **Gli acquisti copiati da un sito, come la pagina «Acquisti» di Klarna, si incollano su «Acquisti e ordini».**
 - **Le Impostazioni sono più ordinate,** con riquadri separati e, nelle pagine lunghe, una barra per saltare alle sezioni.
 
-Tutte le novità e le cose da sapere sono nella [pagina della versione 0.5.4](https://github.com/qbl-labs/CYMo/releases/tag/v0.5.4); le versioni precedenti sono in [Releases](https://github.com/qbl-labs/CYMo/releases).
+Tutte le novità e le cose da sapere sono nella [pagina della versione 0.5.4](https://github.com/qbl-labs/CYMo/releases/tag/v0.5.4); le novità di tutte le versioni sono in [CHANGELOG.md](CHANGELOG.md).
 
 ## Indice
 
