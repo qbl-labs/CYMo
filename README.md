@@ -5,26 +5,26 @@
 
 # Control Your Money
 
-**I soldi sotto il tuo controllo.** CYMo è un programma gratuito per Windows 11 che mette insieme i tuoi conti e quelli in comune e ti fa vedere come andranno i prossimi mesi: le entrate che arrivano, le spese fisse, quelle che hai in programma. I dati restano sul tuo computer e non c'è un account da creare.
+**I soldi sotto il tuo controllo.** CYMo è un programma gratuito per Windows 11 e per i Mac con chip Apple che mette insieme i tuoi conti e quelli in comune e ti fa vedere come andranno i prossimi mesi: le entrate che arrivano, le spese fisse, quelle che hai in programma. I dati restano sul tuo computer e non c'è un account da creare.
 
-**[Scarica la beta per Windows](https://github.com/qbl-labs/CYMo/releases/latest)** · [Il sito, cymo.it](https://cymo.it) · [Privacy](https://cymo.it/privacy)
+**[Scarica la beta per Windows o per Mac](https://github.com/qbl-labs/CYMo/releases/latest)** · [Il sito, cymo.it](https://cymo.it) · [Privacy](https://cymo.it/privacy)
 
 ![La Dashboard di CYMo: quanto puoi ancora spendere questo mese, il disponibile di oggi sopra la riserva, spese fisse, patrimonio e prossime scadenze. Dati di esempio.](immagini/home.png)
 
-## Novità della versione 0.5.4
+## Novità della versione 0.6
 
-- **Puoi togliere dal PC dell'altra persona le cose tue che le versioni 0.5.0 e 0.5.1 le avevano mandato.** CYMo le cerca e te le mostra in «Da sistemare»; con «Toglile dal suo PC» spariscono dal suo PC al prossimo scambio e restano solo tue.
-- **La cifratura usa `cryptography`,** una libreria riconosciuta e controllata da moltissimi programmi, al posto del codice scritto da noi. I dati e gli scambi che hai già restano leggibili.
-- **CYMo è più difficile da bloccare** con un vecchio file Excel rovinato o con un testo importato molto lungo.
-- **«Carica file» è in alto a destra su ogni pagina,** e il pulsante principale è «Scegli i file».
-- **Gli acquisti copiati da un sito, come la pagina «Acquisti» di Klarna, si incollano su «Acquisti e ordini».**
-- **Le Impostazioni sono più ordinate,** con riquadri separati e, nelle pagine lunghe, una barra per saltare alle sezioni.
+- **CYMo c'è anche per Mac** con chip Apple, e un Mac può stare nello stesso gruppo di un PC.
+- **La pagina Investimenti è rifatta:** numeri principali in cima, titoli raggruppati per dossier e per tipo, e per ogni dossier scegli come è tassato.
+- **C'è la pagina dei fondi pensione,** con quanto hai versato, quanto vale il fondo e come è andato.
+- **CYMo legge più file:** il PDF trimestrale e la carta di credito Fineco, l'estratto Revolut con conto e deposito insieme, le DSU e le attestazioni ISEE.
+- **Le bollette di luce e gas dicono se sono pagate,** e lo stipendio è diviso fra base ed extra.
+- **I computer del gruppo si tengono aggiornati da soli.**
 
-Tutte le novità e le cose da sapere sono nella [pagina della versione 0.5.4](https://github.com/qbl-labs/CYMo/releases/tag/v0.5.4); le novità di tutte le versioni sono in [CHANGELOG.md](CHANGELOG.md).
+Tutte le novità e le cose da sapere sono nella [pagina della versione 0.6.0](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.0); le novità di tutte le versioni sono in [CHANGELOG.md](CHANGELOG.md).
 
 ## Indice
 
-- [Novità della versione 0.5.4](#novità-della-versione-054)
+- [Novità della versione 0.6](#novità-della-versione-06)
 - [Cosa fa](#cosa-fa)
 - [Tutte le funzioni](#tutte-le-funzioni)
 - [Quali file legge](#quali-file-legge)
@@ -135,8 +135,8 @@ L'elenco completo è nella pagina [Privacy](https://cymo.it/privacy).
 
 ## Installare e cominciare
 
-1. **Scarichi CYMo** da [cymo.it](https://cymo.it) oppure dalla pagina [Releases](https://github.com/qbl-labs/CYMo/releases/latest). Il file da aprire è quello che finisce con `-setup.exe`; quelli con «aggiornamento» nel nome servono al programma per aggiornarsi e non vanno scaricati a mano.
-2. **Lo installi.** Non servono i permessi di amministratore. Windows può mostrare l'avviso «Windows ha protetto il PC», perché l'installatore non ha ancora un certificato a pagamento: scegli «Ulteriori informazioni» e poi «Esegui comunque». Su cymo.it c'è l'impronta SHA-256 per controllare che il file sia quello giusto.
+1. **Scarichi CYMo** da [cymo.it](https://cymo.it) oppure dalla pagina [Releases](https://github.com/qbl-labs/CYMo/releases/latest). Il file da aprire è quello che finisce con `-setup.exe` su Windows e con `.dmg` sul Mac; gli altri servono al programma per aggiornarsi e non vanno scaricati a mano.
+2. **Lo installi.** Su Windows non servono i permessi di amministratore. Windows può mostrare l'avviso «Windows ha protetto il PC», perché l'installatore non ha ancora un certificato a pagamento: scegli «Ulteriori informazioni» e poi «Esegui comunque». Su cymo.it c'è l'impronta SHA-256 per controllare che il file sia quello giusto. Sul Mac trascini CYMo nelle Applicazioni; la prima volta il Mac avvisa che non può verificarlo, e lo apri da Impostazioni di Sistema, «Privacy e sicurezza», «Apri comunque».
 3. **Prendi gli estratti conto** dal sito o dall'app della tua banca.
 4. **Li carichi.** Il programma riconosce il conto da solo. Se carichi due volte lo stesso periodo, i movimenti non si contano due volte.
 
@@ -149,7 +149,7 @@ CYMo è una beta: tutto ciò che c'è funziona, e altre funzioni sono in svilupp
 | Quando | Cosa |
 |---|---|
 | **Entro dicembre 2026** | Dati di costo e composizione dei fondi da una fonte nuova; schede complete per ogni tipo di titolo |
-| **Entro giugno 2027** | Versione per Mac; file del Portale Consumi di ARERA; cambi di tutte le valute; Intesa Sanpaolo con carte e valute; titoli scritti a mano, Degiro e Coinbase; fondi pensione, polizze, buoni postali e oro; installazione dal Microsoft Store; sincronizzazione da PC a PC nella stessa rete |
+| **Entro giugno 2027** | File del Portale Consumi di ARERA; cambi di tutte le valute; Intesa Sanpaolo con carte e valute; titoli scritti a mano, Degiro e Coinbase; polizze, buoni postali e oro; installazione dal Microsoft Store; sincronizzazione da PC a PC nella stessa rete |
 | **Da luglio 2027** | Tredicesima parziale ed entrate stagionali; coppie senza conto comune; scelte a confronto anche per mutuo, affitto e lavori; ISEE per altri familiari |
 
 Il piano completo è su [cymo.it](https://cymo.it).

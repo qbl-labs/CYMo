@@ -2,6 +2,25 @@
 
 Cosa cambia a ogni versione di Control Your Money, dalla più recente. Ogni versione ha anche la sua pagina in [Releases](https://github.com/qbl-labs/CYMo/releases), con il file da scaricare e le cose da sapere prima di usarla.
 
+## 0.6.0, 14 dicembre 2026
+
+Cosa cambia rispetto alla 0.5.4. Il file da scaricare è nella [pagina della versione 0.6.0](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.0).
+
+- **CYMo c'è anche per Mac,** sui computer con chip Apple e macOS 13.5 o successivo. È lo stesso programma, e un Mac può stare nello stesso gruppo di un PC.
+- **La pagina Investimenti è rifatta.** I numeri principali sono in cima, i titoli sono raggruppati per dossier e per tipo di strumento e puoi filtrarli. Per ogni dossier scegli come è tassato, e in un dossier cointestato dici di chi è ogni titolo.
+- **C'è la pagina dei fondi pensione,** dentro Patrimonio. Carichi i prospetti del fondo e vedi quanto hai versato, quanto vale e come è andato nel tempo.
+- **CYMo legge più file di Fineco:** l'estratto conto trimestrale in PDF, l'export della carta di credito e, fra i movimenti, acquisti, vendite, cedole e dividendi dei titoli.
+- **L'estratto Revolut che mette insieme conto e deposito adesso si carica.** Prima CYMo lo rifiutava per intero.
+- **Lo stipendio è diviso fra base ed extra.** Tredicesima e premi arrivati nello stesso bonifico compaiono su una riga a parte.
+- **Per l'ISEE CYMo legge le DSU e le attestazioni che hai già presentato,** ne tiene lo storico e le confronta con i suoi dati. Legge anche la Certificazione Unica scaricata dal Cassetto fiscale.
+- **Le bollette dicono se sono pagate.** CYMo abbina ogni bolletta di luce e gas al suo addebito e stima gli importi dei mesi che vengono guardando la stagione.
+- **Gli ordini online trovano il pagamento con più precisione,** anche quando hai pagato da un conto in un'altra valuta. La lettura delle email degli ordini sbaglia meno articoli e prezzi.
+- **I PC del gruppo si tengono aggiornati da soli:** CYMo controlla se un altro ha scritto qualcosa di nuovo e lo scambia poco dopo.
+- **Puoi creare una categoria nuova mentre scegli,** dalla tendina stessa.
+- **In «Da sistemare» puoi dire che un documento o un movimento non ci sarà,** e CYMo smette di chiederlo. Se tu e l'altra persona avete scritto la stessa casa, ti chiede se è la stessa.
+- **La finestra di Windows si comporta da programma:** il tasto destro apre il menù di CYMo al posto di quello del browser.
+- **Corretto un blocco all'avvio** in cui la finestra di Windows poteva restare sulla schermata di attesa.
+
 ## 0.5.4, 10 dicembre 2026
 
 Cosa cambia rispetto alla 0.5.3. Il file da scaricare è nella [pagina della versione 0.5.4](https://github.com/qbl-labs/CYMo/releases/tag/v0.5.4).
