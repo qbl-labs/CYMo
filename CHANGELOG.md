@@ -2,6 +2,18 @@
 
 Cosa cambia a ogni versione di Control Your Money, dalla più recente. Ogni versione ha anche la sua pagina in [Releases](https://github.com/qbl-labs/CYMo/releases), con il file da scaricare e le cose da sapere prima di usarla.
 
+## 0.6.1, 14 dicembre 2026
+
+Cosa cambia rispetto alla 0.6.0. Il file da scaricare è nella [pagina della versione 0.6.1](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.1).
+
+- **Corretto un difetto di sicurezza della 0.6.0 che riguarda la password sui dati.** Conviene aggiornare.
+- **Altre correzioni di sicurezza:** sulle copie di riserva dei dati, sui permessi dei file sul Mac, sulle risposte che arrivano dal sito di scambio e sui file fatti apposta per bloccare il programma.
+- **Dove un numero manca, CYMo adesso lo dice e spiega perché,** invece di mostrare zero. Vale per Mese, fondi pensione, patrimonio, ISEE e costi dei fondi.
+- **Nella pagina Investimenti** si legge a quando risalgono i prezzi, e il netto se vendi è distinto dal guadagno.
+- **Gli errori sui file caricati sono scritti in italiano** e dicono cosa non va.
+- **Se un aggiornamento non si installa, CYMo riparte com'era e lo dice,** invece di restare fermo a ogni apertura.
+- **Sul Mac puoi cercare una parola nella pagina con Cmd+F.**
+
 ## 0.6.0, 14 dicembre 2026
 
 Cosa cambia rispetto alla 0.5.4. Il file da scaricare è nella [pagina della versione 0.6.0](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.0).

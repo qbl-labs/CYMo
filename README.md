@@ -11,20 +11,19 @@
 
 ![La Dashboard di CYMo: quanto puoi ancora spendere questo mese, il disponibile di oggi sopra la riserva, spese fisse, patrimonio e prossime scadenze. Dati di esempio.](immagini/home.png)
 
-## Novità della versione 0.6
+## Novità della versione 0.6.1
 
-- **CYMo c'è anche per Mac** con chip Apple, e un Mac può stare nello stesso gruppo di un PC.
-- **La pagina Investimenti è rifatta:** numeri principali in cima, titoli raggruppati per dossier e per tipo, e per ogni dossier scegli come è tassato.
-- **C'è la pagina dei fondi pensione,** con quanto hai versato, quanto vale il fondo e come è andato.
-- **CYMo legge più file:** il PDF trimestrale e la carta di credito Fineco, l'estratto Revolut con conto e deposito insieme, le DSU e le attestazioni ISEE.
-- **Le bollette di luce e gas dicono se sono pagate,** e lo stipendio è diviso fra base ed extra.
-- **I computer del gruppo si tengono aggiornati da soli.**
+- **Corretto un difetto di sicurezza della 0.6.0 che riguarda la password sui dati,** insieme ad altre correzioni di sicurezza. Conviene aggiornare.
+- **Dove un numero manca, CYMo lo dice e spiega perché,** invece di mostrare zero.
+- **Gli errori sui file caricati sono scritti in italiano** e dicono cosa non va.
+- **Sul Mac puoi cercare una parola nella pagina con Cmd+F.**
+- **Se un aggiornamento non si installa, CYMo riparte com'era e lo dice.**
 
-Tutte le novità e le cose da sapere sono nella [pagina della versione 0.6.0](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.0); le novità di tutte le versioni sono in [CHANGELOG.md](CHANGELOG.md).
+Tutte le novità e le cose da sapere sono nella [pagina della versione 0.6.1](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.1); le novità di tutte le versioni sono in [CHANGELOG.md](CHANGELOG.md).
 
 ## Indice
 
-- [Novità della versione 0.6](#novità-della-versione-06)
+- [Novità della versione 0.6.1](#novità-della-versione-061)
 - [Cosa fa](#cosa-fa)
 - [Tutte le funzioni](#tutte-le-funzioni)
 - [Quali file legge](#quali-file-legge)
