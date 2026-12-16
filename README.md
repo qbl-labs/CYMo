@@ -5,25 +5,26 @@
 
 # Control Your Money
 
-**I soldi sotto il tuo controllo.** CYMo è un programma gratuito per Windows 11 e per i Mac con chip Apple che mette insieme i tuoi conti e quelli in comune e ti fa vedere come andranno i prossimi mesi: le entrate che arrivano, le spese fisse, quelle che hai in programma. I dati restano sul tuo computer e non c'è un account da creare.
+**I soldi sotto il tuo controllo.** CYMo è un programma gratuito per Windows 11 e per i Mac con chip Apple, e anche per Linux (testato su Ubuntu 26.04), che mette insieme i tuoi conti e quelli in comune e ti fa vedere come andranno i prossimi mesi: le entrate che arrivano, le spese fisse, quelle che hai in programma. I dati restano sul tuo computer e non c'è un account da creare.
 
-**[Scarica la beta per Windows o per Mac](https://github.com/qbl-labs/CYMo/releases/latest)** · [Il sito, cymo.it](https://cymo.it) · [Privacy](https://cymo.it/privacy)
+**[Scarica la beta per Windows, per Mac o per Linux](https://github.com/qbl-labs/CYMo/releases/latest)** · [Il sito, cymo.it](https://cymo.it) · [Privacy](https://cymo.it/privacy)
 
 ![La Dashboard di CYMo: quanto puoi ancora spendere questo mese, il disponibile di oggi sopra la riserva, spese fisse, patrimonio e prossime scadenze. Dati di esempio.](immagini/home.png)
 
-## Novità della versione 0.6.1
+## Novità della versione 0.6.2
 
-- **Corretto un difetto di sicurezza della 0.6.0 che riguarda la password sui dati,** insieme ad altre correzioni di sicurezza. Conviene aggiornare.
-- **Dove un numero manca, CYMo lo dice e spiega perché,** invece di mostrare zero.
-- **Gli errori sui file caricati sono scritti in italiano** e dicono cosa non va.
-- **Sul Mac puoi cercare una parola nella pagina con Cmd+F.**
-- **Se un aggiornamento non si installa, CYMo riparte com'era e lo dice.**
+- **CYMo c'è anche per Linux,** in un file solo, testato su Ubuntu 26.04.
+- **Carica file legge gli estratti in OFX, QIF e CAMT.053** senza chiedere le colonne.
+- **I movimenti si esportano in CSV o in Excel,** e i riepiloghi di Mese e Anno si salvano in PDF.
+- **Acquisti confronta l'importo dell'ordine con il pagamento** e segnala dove sono diversi.
+- **Sette pagine hanno i riquadri in un ordine nuovo,** con le cifre principali in alto.
+- **Nei campi password c'è «Mostra password».**
 
-Tutte le novità e le cose da sapere sono nella [pagina della versione 0.6.1](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.1); le novità di tutte le versioni sono in [CHANGELOG.md](CHANGELOG.md).
+Tutte le novità e le cose da sapere sono nella [pagina della versione 0.6.2](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.2); le novità di tutte le versioni sono in [CHANGELOG.md](CHANGELOG.md).
 
 ## Indice
 
-- [Novità della versione 0.6.1](#novità-della-versione-061)
+- [Novità della versione 0.6.2](#novità-della-versione-062)
 - [Cosa fa](#cosa-fa)
 - [Tutte le funzioni](#tutte-le-funzioni)
 - [Quali file legge](#quali-file-legge)
@@ -134,8 +135,8 @@ L'elenco completo è nella pagina [Privacy](https://cymo.it/privacy).
 
 ## Installare e cominciare
 
-1. **Scarichi CYMo** da [cymo.it](https://cymo.it) oppure dalla pagina [Releases](https://github.com/qbl-labs/CYMo/releases/latest). Il file da aprire è quello che finisce con `-setup.exe` su Windows e con `.dmg` sul Mac; gli altri servono al programma per aggiornarsi e non vanno scaricati a mano.
-2. **Lo installi.** Su Windows non servono i permessi di amministratore. Windows può mostrare l'avviso «Windows ha protetto il PC», perché l'installatore non ha ancora un certificato a pagamento: scegli «Ulteriori informazioni» e poi «Esegui comunque». Su cymo.it c'è l'impronta SHA-256 per controllare che il file sia quello giusto. Sul Mac trascini CYMo nelle Applicazioni; la prima volta il Mac avvisa che non può verificarlo, e lo apri da Impostazioni di Sistema, «Privacy e sicurezza», «Apri comunque».
+1. **Scarichi CYMo** da [cymo.it](https://cymo.it) oppure dalla pagina [Releases](https://github.com/qbl-labs/CYMo/releases/latest). Il file da aprire è quello che finisce con `-setup.exe` su Windows, con `.dmg` sul Mac e con `.AppImage` su Linux; gli altri servono al programma per aggiornarsi e non vanno scaricati a mano.
+2. **Lo installi.** Su Windows non servono i permessi di amministratore. Windows può mostrare l'avviso «Windows ha protetto il PC», perché l'installatore non ha ancora un certificato a pagamento: scegli «Ulteriori informazioni» e poi «Esegui comunque». Su cymo.it c'è l'impronta SHA-256 per controllare che il file sia quello giusto. Sul Mac trascini CYMo nelle Applicazioni; la prima volta il Mac avvisa che non può verificarlo, e lo apri da Impostazioni di Sistema, «Privacy e sicurezza», «Apri comunque». Su Linux il file `.AppImage` è un file solo: lo metti in una cartella tua, gli dai il permesso di essere eseguito dalle sue proprietà e lo apri. È costruito su Ubuntu 24.04 ed è testato su Ubuntu 26.04; sulle altre versioni di Linux può funzionare, ma non è stato testato. Serve un computer a 64 bit con processore Intel o AMD.
 3. **Prendi gli estratti conto** dal sito o dall'app della tua banca.
 4. **Li carichi.** Il programma riconosce il conto da solo. Se carichi due volte lo stesso periodo, i movimenti non si contano due volte.
 

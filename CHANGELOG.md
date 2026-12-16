@@ -2,6 +2,31 @@
 
 Cosa cambia a ogni versione di Control Your Money, dalla più recente. Ogni versione ha anche la sua pagina in [Releases](https://github.com/qbl-labs/CYMo/releases), con il file da scaricare e le cose da sapere prima di usarla.
 
+## 0.6.2, 16 dicembre 2026
+
+Cosa cambia rispetto alla 0.6.1. Il file da scaricare è nella [pagina della versione 0.6.2](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.2).
+
+- **CYMo c'è anche per Linux.** È un file solo, da aprire senza installarlo, ed è testato su Ubuntu 26.04. Su Ubuntu si può aggiungere al menù delle applicazioni.
+- **Carica file legge gli estratti in OFX, QIF e CAMT.053,** anche con estensione .qfx o dentro uno .zip, senza chiedere le colonne.
+- **I movimenti si esportano in CSV o in Excel,** con i filtri della pagina. I riepiloghi di Mese e Anno si salvano in PDF.
+- **Nei campi password c'è «Mostra password».**
+- **Acquisti confronta l'importo dell'ordine con il pagamento.** Il filtro «Importo da controllare» mostra gli ordini con un pagamento di importo diverso dal totale, e «La differenza è giusta» conferma quelli corretti.
+- **La stima ISEE chiede prima di completare o confermare i redditi.** Nella pagina la stima è prima dello storico ISEE.
+- **Mese e Dashboard scrivono «Nessun dato caricato» per un mese senza estratti,** e nei confronti compare «Mancano i dati» al posto degli zeri. Le spese senza categoria sono incluse nei totali. Nella Dashboard la cifra da spendere è «secondo i budget che hai scelto» e la previsione a 12 mesi è «rispetto a oggi».
+- **Sette pagine hanno i riquadri in un ordine nuovo,** con le cifre principali in alto: Stima ISEE, Carica file, Bollette e fornitori, Stipendio nel tempo, Fondi pensione, Mese e Investimenti.
+- **Le pagine con molti dati si aprono più in fretta:** ricerca nei movimenti, Sincronizza, Dashboard e abbonamenti doppi.
+- **La retta del nido si riconosce anche con i pagamenti su più conti,** e gli importi interi si arrotondano allo stesso modo in tutto il programma.
+- **Nei debiti il capitale restituito e i mesi di soli interessi non possono essere negativi,** e il riquadro «Conti con terzi» distingue le rate, ciò che devi restituire e ciò che devi riavere.
+- **Prima di ricostruire i dati ricevuti dagli altri computer del gruppo, CYMo fa una copia di sicurezza.**
+- **Se chiudi CYMo e lo riapri subito, la finestra aspetta che il programma di prima finisca** e non resta ferma sulla schermata di attesa.
+- **L'attivazione della password sui dati riesce anche se CYMo sta ancora lavorando in sottofondo.** Se chiudi CYMo e il lavoro finisce, l'attivazione non si annulla, e se non riesce lo dice un avviso quando lo riapri.
+- **Se la 0.6.1 ha lasciato l'attivazione della password a metà, dopo aver inserito la password i dati si aprono, completi.** Movimenti, voci divise e gruppo ci sono ancora. Un avviso dice che la password dei dati non è stata attivata e come attivarla da Impostazioni → Password.
+- **I dati interi dopo una chiusura brusca non vengono più creduti rovinati.** Se CYMo si fermava mentre scriveva, poteva proporre, a ogni apertura, di ripartire dall'ultima copia di sicurezza, che toglie dalla vista gli ultimi salvataggi. Adesso i dati si aprono com'erano.
+- **Un file con importi oltre il limite, o un archivio compresso rovinato, viene rifiutato con una spiegazione.** Se nei dati ci sono già movimenti così, CYMo si apre lo stesso e puoi ripartire dalla copia di sicurezza precedente.
+- **Sul Mac, con «Esci» dal Dock si spegne anche il servizio di CYMo.**
+- **Sul Mac i file si caricano anche quando CYMo non riesce a leggere la sua chiave nel Portachiavi:** la copia di sicurezza si fa senza firma. Se la cartella dei dati sta dentro una cartella condivisa, non eredita più i permessi di accesso di quella cartella.
+- **I testi del programma e la guida sono riscritti** con frasi che descrivono la funzione. Il pulsante di caricamento si chiama «Carica» ovunque, i giroconti hanno questo nome in tutte le pagine e si parla di criptovalute.
+
 ## 0.6.1, 14 dicembre 2026
 
 Cosa cambia rispetto alla 0.6.0. Il file da scaricare è nella [pagina della versione 0.6.1](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.1).
