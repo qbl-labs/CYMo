@@ -11,20 +11,21 @@
 
 ![La Dashboard di CYMo: quanto puoi ancora spendere questo mese, il disponibile di oggi sopra la riserva, spese fisse, patrimonio e prossime scadenze. Dati di esempio.](immagini/home.png)
 
-## Novità della versione 0.6.2
+## Novità della versione 0.6.3
 
-- **CYMo c'è anche per Linux,** in un file solo, testato su Ubuntu 26.04.
-- **Carica file legge gli estratti in OFX, QIF e CAMT.053** senza chiedere le colonne.
-- **I movimenti si esportano in CSV o in Excel,** e i riepiloghi di Mese e Anno si salvano in PDF.
-- **Acquisti confronta l'importo dell'ordine con il pagamento** e segnala dove sono diversi.
-- **Sette pagine hanno i riquadri in un ordine nuovo,** con le cifre principali in alto.
-- **Nei campi password c'è «Mostra password».**
+- **Quando il PC di un'altra persona entra nel gruppo,** le categorie, i budget e le impostazioni di chi c'era già restano come sono.
+- **I conti cointestati e quelli dell'altra persona si vedono sul suo PC senza doverli condividere uno per uno,** anche se li hai caricati tu.
+- **La stima ISEE legge più documenti,** compreso il prospetto ISEE di Fineco.
+- **Da Sincronizza si possono riprendere i dati di prima** dell'ingresso in un gruppo.
+- **Se un altro programma tiene occupato il file dei dati,** CYMo aspetta e riprova.
+- **Un documento rovinato o troppo pesante non blocca più CYMo.**
+- **CYMo legge i prospetti del fondo pensione gestito da Capita.**
 
-Tutte le novità e le cose da sapere sono nella [pagina della versione 0.6.2](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.2); le novità di tutte le versioni sono in [CHANGELOG.md](CHANGELOG.md).
+Tutte le novità e le cose da sapere sono nella [pagina della versione 0.6.3](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.3); le novità di tutte le versioni sono in [CHANGELOG.md](CHANGELOG.md).
 
 ## Indice
 
-- [Novità della versione 0.6.2](#novità-della-versione-062)
+- [Novità della versione 0.6.3](#novità-della-versione-063)
 - [Cosa fa](#cosa-fa)
 - [Tutte le funzioni](#tutte-le-funzioni)
 - [Quali file legge](#quali-file-legge)
