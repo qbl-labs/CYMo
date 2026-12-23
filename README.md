@@ -20,6 +20,8 @@
 - **Sette pagine hanno i riquadri in un ordine nuovo,** con le cifre principali in alto.
 - **Nei campi password c'è «Mostra password».**
 
+> **Copie dei dati.** Con «Ricarica una copia» carica solo copie dei dati fatte da te o da una persona di cui ti fidi.
+
 Tutte le novità e le cose da sapere sono nella [pagina della versione 0.6.2](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.2); le novità di tutte le versioni sono in [CHANGELOG.md](CHANGELOG.md).
 
 ## Indice
