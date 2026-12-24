@@ -2,6 +2,46 @@
 
 Cosa cambia a ogni versione di Control Your Money, dalla più recente. Ogni versione ha anche la sua pagina in [Releases](https://github.com/qbl-labs/CYMo/releases), con il file da scaricare e le cose da sapere prima di usarla.
 
+## 0.6.4, 24 dicembre 2026
+
+Cosa cambia rispetto alla 0.6.2. Il file da scaricare è nella [pagina della versione 0.6.4](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.4).
+
+Questa versione contiene anche tutte le novità della 0.6.3.
+
+- **L'aggiornamento non lascia più CYMo a metà.** Finché non ha finito, la finestra resta sullo schermo e lo dice. Se un file resta bloccato per più di 30 secondi, CYMo resta intero alla versione di prima.
+- **Quando CYMo non si apre o non riesce ad aprire i dati, compare una finestra per segnalare il problema.** Mostra il testo che viene inviato, che non contiene il tuo nome, i tuoi importi, i nomi dei file né il registro del programma.
+- **Se al posto dei dati protetti trova un file non protetto, CYMo si ferma, lo dice e lo apre solo dopo la tua conferma.**
+- **Se i dati sono spariti o vuoti e il portachiavi del computer è chiuso, CYMo dice che la copia di sicurezza c'è.** Il pulsante è «Sblocca il portachiavi» su Linux e «Riprova» sul Mac, e CYMo ricomincia da zero solo se lo scegli tu.
+- **CYMo non cancella più la chiave di «Ricorda su questo PC» quando sparisce il file che serve ad aprire i dati protetti.** Se il file torna al suo posto, i dati si riaprono senza password.
+- **Sul Mac, se il Portachiavi è chiuso all'avvio, CYMo lo dice prima di aprire un file dei dati che non riconosce.**
+- **Per chi non riesce ad aprire CYMo dopo un aggiornamento c'è una pagina di aiuto** con i passi per ripartire, su cymo.it e in fondo a queste note.
+- **Se un conto visto in due resta bloccato dopo un cambio di chiave,** il tuo PC lo riconosce e rimette la sua chiave. Se qualcuno resta fuori da un conto, compare una voce in «Da sistemare».
+- **Una copia vecchia dei dati ricaricata non manda più agli altri PC del gruppo le modifiche che aveva in attesa,** che coprivano quelle più nuove.
+- **Corrette alcune falle di sicurezza nello scambio fra PC e nella lettura dei file,** compresi i PDF e il ricaricamento di una copia dei dati. Le librerie che leggono i PDF e che proteggono i dati sono aggiornate.
+- **Gli ordini di Amazon da 1.000 € in su si leggono.** Prima CYMo li scartava perché la cifra ha la virgola delle migliaia.
+- **Altre correzioni:** gli importi in valuta, il pulsante «Annulla» dell'Assistente, i file di Amazon ricaricati, le voci «Solo io» nello scambio fra PC, il costo dei certificati Vontobel e l'avviso quando i dati non sono più protetti.
+- **Quando il PC di un'altra persona entra nel gruppo, le categorie, i budget e le impostazioni di chi c'era già restano come sono.**
+- **I conti cointestati e quelli dell'altra persona si vedono sul suo PC senza doverli condividere uno per uno,** anche se li hai caricati tu.
+- **I budget proposti li calcola un solo PC del gruppo e gli altri li ricevono,** così sull'altro PC non si rifanno né si tolgono a ogni apertura.
+- **Il nome di un conto «Solo io» non arriva più all'altra persona con la chiusura di un altro conto.** Vale per i gruppi creati da adesso.
+- **Se manca la corrente mentre attivi o togli la password,** CYMo non propone più una copia più vecchia a dati che sono sani.
+- **La pagina di Sincronizza non resta più senza uscita quando inviti un altro PC.** Se CYMo sta sincronizzando lo dice, tiene il menù e si apre da sola quando ha finito, e il codice dell'invito compare appena è pronto.
+- **Da Sincronizza si possono riprendere i dati di prima** dalla copia fatta prima di entrare in un gruppo, se dopo l'ingresso i conti non ci sono più.
+- **La password sui dati si attiva solo dopo che l'archivio di un ripristino è protetto.** Se CYMo non riesce a proteggerlo, la pagina dice quale archivio è e perché.
+- **I documenti si leggono in un processo separato, con limiti di tempo e di memoria, che al programma rimanda soltanto dati,** così un file rovinato o troppo pesante non blocca CYMo.
+- **Se un altro programma tiene occupato il file dei dati,** CYMo aspetta e riprova invece di proporre una copia più vecchia.
+- **Se un altro programma tiene aperto il file della richiesta della password,** CYMo non propone più di ripartire da una copia più vecchia: la pagina offre «Riprova».
+- **Un documento rovinato o troppo pesante non blocca più CYMo:** la lettura si ferma, la pagina dice che il file non è leggibile e gli altri file caricati insieme si leggono lo stesso.
+- **Il cambio di una valuta nuova arriva subito,** dal file giornaliero della Banca centrale europea.
+- **La stima ISEE legge il prospetto ISEE di Fineco,** le Certificazioni Uniche, i valori della DSU e i prospetti di banca fatti a tabella. Conta la casa una volta sola, usa le caselle del modulo INPS e tiene nella stima dell'anno dopo chi vive con voi.
+- **In Energia un intervento detraibile può avere un «Anno della prima rata»** diverso dall'anno del pagamento. I conti in valuta usano i cambi ufficiali e in Proprietà c'è il campo della rendita catastale.
+- **CYMo legge i prospetti annuali del fondo pensione gestito da Capita.**
+- **Un titolo venduto tutto vale zero anche se il file della banca non riporta il prezzo,** e lo stesso vale per le vendite parziali.
+- **Corretti otto errori di calcolo in casi particolari,** per esempio lo stesso titolo in due dossier o il premio sanitario contato due volte.
+- **Il totale delle bollette Octopus si legge con il segno e tutte le cifre.**
+- **Una spesa pianificata scritta a parole (AI) si compila solo con importi e mesi che si leggono nella domanda.** Ciò che non si trova resta vuoto.
+- **La Dashboard si apre più in fretta con archivi grandi,** e il pulsante «Rinomina» di Sincronizza non esce più dalla riga.
+
 ## 0.6.2, 16 dicembre 2026
 
 Cosa cambia rispetto alla 0.6.1. Il file da scaricare è nella [pagina della versione 0.6.2](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.2).

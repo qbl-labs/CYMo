@@ -11,28 +11,31 @@
 
 ![La Dashboard di CYMo: quanto puoi ancora spendere questo mese, il disponibile di oggi sopra la riserva, spese fisse, patrimonio e prossime scadenze. Dati di esempio.](immagini/home.png)
 
-## Novità della versione 0.6.2
+## Novità della versione 0.6.4
 
-- **CYMo c'è anche per Linux,** in un file solo, testato su Ubuntu 26.04.
-- **Carica file legge gli estratti in OFX, QIF e CAMT.053** senza chiedere le colonne.
-- **I movimenti si esportano in CSV o in Excel,** e i riepiloghi di Mese e Anno si salvano in PDF.
-- **Acquisti confronta l'importo dell'ordine con il pagamento** e segnala dove sono diversi.
-- **Sette pagine hanno i riquadri in un ordine nuovo,** con le cifre principali in alto.
-- **Nei campi password c'è «Mostra password».**
+- **L'aggiornamento non lascia più CYMo a metà,** e se CYMo non si apre o non riesce ad aprire i dati compare una finestra per segnalare il problema.
+- **Se i dati sono spariti, vuoti o sostituiti da un file diverso,** CYMo si ferma e lo dice, e se c'è una copia di sicurezza la propone.
+- **Corrette alcune falle di sicurezza** nello scambio fra PC e nella lettura dei file.
+- **Quando il PC di un'altra persona entra nel gruppo,** le categorie, i budget e le impostazioni di chi c'era già restano come sono.
+- **I conti cointestati e quelli dell'altra persona si vedono sul suo PC senza doverli condividere uno per uno,** anche se li hai caricati tu.
+- **La stima ISEE legge più documenti,** compreso il prospetto ISEE di Fineco.
+- **Da Sincronizza si possono riprendere i dati di prima** dell'ingresso in un gruppo.
+- **Un documento rovinato o troppo pesante non blocca più CYMo.**
+- **CYMo legge i prospetti del fondo pensione gestito da Capita.**
+- **Gli ordini di Amazon da 1.000 € in su si leggono.**
 
-> **Copie dei dati.** Con «Ricarica una copia» carica solo copie dei dati fatte da te o da una persona di cui ti fidi.
-
-Tutte le novità e le cose da sapere sono nella [pagina della versione 0.6.2](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.2); le novità di tutte le versioni sono in [CHANGELOG.md](CHANGELOG.md).
+Tutte le novità e le cose da sapere sono nella [pagina della versione 0.6.4](https://github.com/qbl-labs/CYMo/releases/tag/v0.6.4); le novità di tutte le versioni sono in [CHANGELOG.md](CHANGELOG.md).
 
 ## Indice
 
-- [Novità della versione 0.6.2](#novità-della-versione-062)
+- [Novità della versione 0.6.4](#novità-della-versione-064)
 - [Cosa fa](#cosa-fa)
 - [Tutte le funzioni](#tutte-le-funzioni)
 - [Quali file legge](#quali-file-legge)
 - [I tuoi dati e la sicurezza](#i-tuoi-dati-e-la-sicurezza)
 - [Installare e cominciare](#installare-e-cominciare)
 - [Cosa arriva](#cosa-arriva)
+- [Se CYMo non si apre dopo un aggiornamento](#se-cymo-non-si-apre-dopo-un-aggiornamento)
 - [Errori e suggerimenti](#errori-e-suggerimenti)
 
 ## Cosa fa
@@ -155,6 +158,16 @@ CYMo è una beta: tutto ciò che c'è funziona, e altre funzioni sono in svilupp
 | **Da luglio 2027** | Tredicesima parziale ed entrate stagionali; coppie senza conto comune; scelte a confronto anche per mutuo, affitto e lavori; ISEE per altri familiari |
 
 Il piano completo è su [cymo.it](https://cymo.it).
+
+## Se CYMo non si apre dopo un aggiornamento
+
+Questa sezione serve se, dopo un aggiornamento, CYMo mostra a ogni apertura il messaggio «CYMo non è riuscito ad aprire i dati». Può succedere quando il programma viene riaperto mentre l'aggiornamento sta ancora copiando i file: una parte del programma resta alla versione precedente. I dati si trovano in una cartella separata, e questi passi non li cancellano.
+
+1. **Chiudi CYMo e riaprilo.** Se compare la richiesta di aggiornare, scegli «Sì». CYMo si chiude, si aggiorna e si riapre da solo: può volerci più di un minuto, e fino ad allora non va riaperto.
+2. **Se la richiesta non compare, installa di nuovo CYMo.** Chiudi il programma, scarica l'ultima versione da [cymo.it](https://cymo.it) e installala sopra quella che c'è già. Se l'installatore chiede che cosa fare della versione presente, scegli «Non disinstallare» oppure, se è la stessa versione, «Aggiungi/reinstalla componenti». Se resta segnata la scelta «Disinstalla prima di installare», l'installazione riesce lo stesso e i dati rimangono, purché non si metta il segno su «Cancella i dati dell'applicazione».
+3. **Se il messaggio compare ancora, scrivi a ciao@cymo.it** e allega il file `app.log`. Su Windows si trova incollando `%USERPROFILE%\Documents\CYMo` nella barra dell'indirizzo di Esplora file. Se il computer usa OneDrive, questa cartella è diversa da quella che si apre con «Documenti». Il file è cifrato: possono leggerlo solo chi conosce la password dei dati e chi sviluppa CYMo.
+
+Non cancellare la cartella `CYMo` che contiene i dati.
 
 ## Errori e suggerimenti
 
